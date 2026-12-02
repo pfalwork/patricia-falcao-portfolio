@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – MyTrips post-booking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:inherit;text-decoration:none}
+.lbl{font-size:14px;color:#6A6A72}
+.h2{font-weight:500;font-size:36px;letter-spacing:-0.02em;line-height:1.1;margin:0 0 20px}
+.back{display:inline-block;transition:transform .2s ease}
+.back:hover{transform:translateX(-4px)}
+a:focus-visible{outline:3px solid #3B3BF5;outline-offset:3px;border-radius:8px}
+@keyframes enter{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){.enter{animation:enter .5s ease both}}
+@media (prefers-reduced-motion:reduce){.back{transition:none}}
+
+.sb{display:flex;align-items:center;gap:10px;border:0;border-radius:12px;padding:12px 14px;font-family:inherit;font-size:15px;font-weight:500;text-align:left;cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.sb:hover{transform:translateX(4px)}
+.dot{width:32px;height:32px;border:0;border-radius:999px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:background .2s ease,color .2s ease}
+@keyframes stepin{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){.stepin{animation:stepin .4s ease both}}
+@keyframes sl6{0%{opacity:0}3.67%{opacity:1}16.67%{opacity:1}20.33%{opacity:0}100%{opacity:0}}
+.fa,.fm{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.fa{opacity:0}
+.fa.f{opacity:1}
+@media (prefers-reduced-motion:no-preference){.fa{--st:2.4s;animation:sl6 calc(var(--st)*6) ease-in-out infinite;animation-fill-mode:backwards;animation-delay:calc(var(--i)*var(--st))}}
+.tl2{display:block;width:100%;height:auto}
+@keyframes scrl{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(var(--end))}}
+@media (prefers-reduced-motion:no-preference){.sc{animation:scrl 14s ease-in-out infinite alternate}.win:hover .sc{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.sb,.dot{transition:none}.win{overflow-y:auto !important}}
+a:focus-visible,button:focus-visible{outline:3px solid #3B30A0;outline-offset:3px;border-radius:8px}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+<div style="background:#fff;color:#000;font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.5">
+<div class="enter" style="max-width:1100px;margin:0 auto;padding:32px 16px 120px;box-sizing:border-box">
+<a class="back" href="index.html" style="font-size:15px;font-weight:500">← All work</a>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid #EAEAEA;padding-top:14px;font-size:14px;margin-top:40px"><span>eDreams ODIGEO</span><span>Unmoderated usability testing, Prototype testing</span><span>Mar 2023</span></div>
+<h1 style="margin:32px 0 20px;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.03em">Can travellers find their way around a booking after they pay?</h1>
+<p style="margin:0 0 24px;max-width:700px;font-size:20px">eDreams was redesigning the screens customers see right after they book a flight. As UX researcher and co-designer, I tested the new design with 12 travellers. They found the tabs and the hotel option easily. But 7 of 12 found the animations and the hotel pop-up overwhelming, and 4 looked for seats under the wrong menu, so I recommended calming the animations and renaming two labels.</p>
+<div class="lbl" style="margin:72px 0 8px">Challenge</div>
+<p style="margin:0 0 16px;max-width:720px">eDreams was rebuilding My Trips as a travel companion. A timeline would show each customer only what matters at that moment, so the first screens after paying had to work. The business needed to know whether customers would understand the new post-booking experience, and where it would trip them up, before it was built.</p>
+<div class="lbl" style="margin:72px 0 8px">What I did</div>
+<div style="border-bottom:1px solid #EAEAEA"><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">1</span><div style="font-size:17px;max-width:760px">Turned the brief into seven tasks on a Figma prototype of the mobile app: finish a flight booking, then explore what is on the screen afterwards, check booking details, add seats, read about Prime and find a hotel.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">2</span><div style="font-size:17px;max-width:760px">Set up an unmoderated test on TryMata for 12 travellers, launched on 15 March 2023: aged 18 to 54, across Europe, English-speaking, with a flight booked online in the last 12 months.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">3</span><div style="font-size:17px;max-width:760px">Analysed all 12 sessions task by task in one spreadsheet, scoring each brief question yes, not sure or no, with the participant’s words beside it.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">4</span><div style="font-size:17px;max-width:760px">Wrote the findings report with an executive summary, a page per key finding and five recommendations.</div></div></div>
+<div class="lbl" style="margin:72px 0 8px">What I found</div>
+<h2 class="h2">The structure worked, the first moments and a few labels did not</h2>
+<p style="margin:0 0 20px;max-width:720px">Everything about the tabs and Prime went well. The trouble was the first seconds after payment, where to add seats and bags, and what to tap to modify a booking.</p>
+<div style="background:#F5F5F7;border-radius:20px;padding:28px;margin:0 0 32px;box-sizing:border-box;max-width:860px"><div class="lbl" style="margin-bottom:16px">How many of the 12 travellers managed each task</div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Found the three tabs and switched between them</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:100%;height:22px;background:#3B30A0;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">12 of 12</div></div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Understood the timeline and Prime</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:100%;height:22px;background:#3B30A0;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">12 of 12</div></div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Found where to book a hotel</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:100%;height:22px;background:#3B30A0;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">12 of 12</div></div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Found where to modify a booking</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:83%;height:22px;background:#3B30A0;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">10 of 12</div></div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Found the option to book a seat</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:58%;height:22px;background:#FF9D6C;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">7 of 12</div></div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Felt the animation from payment to the tabs was smooth</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:42%;height:22px;background:#FF9D6C;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">5 of 12</div></div><div style="display:flex;align-items:center;gap:14px;font-size:15px;margin-bottom:10px"><div style="flex:0 0 250px;min-width:0">Noticed what they had saved with Prime</div><div style="flex:1 1 200px;min-width:0;background:#fff;border-radius:999px;height:22px;overflow:hidden"><div style="width:50%;height:22px;background:#FF9D6C;border-radius:999px"></div></div><div style="flex:0 0 56px;font-weight:600">6 of 12</div></div><div style="font-size:13px;color:#6A6A72;margin-top:12px">Purple: worked. Orange: where it broke down.</div></div>
+<div class="lbl" style="margin:72px 0 8px">The screens</div>
+<h2 class="h2">What travellers saw</h2>
+<p style="margin:0 0 20px;max-width:720px">The prototype screens from the report, in the order the findings refer to them.</p>
+<div style="background:#F5F5F7;border-radius:20px;padding:28px;margin:0 0 8px;box-sizing:border-box"><div class="lbl" style="margin-bottom:16px">Pick a screen. Hover over a long screen to pause it, or choose a frame in the first one.</div>
+<div style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:0 1 270px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="5"><button type="button" class="sb" onClick="{{ s.pick }}" aria-pressed="{{ s.active }}" style="background:{{ s.btnBg }};color:{{ s.btnColor }}"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:{{ s.numBg }};color:{{ s.numColor }};font-size:12px;font-weight:600">{{ s.num }}</span><span style="flex:1 1 auto">{{ s.name }}</span></button></sc-for>
+</div>
+<div style="flex:1 1 520px;min-width:0">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="5"><sc-if value="{{ s.active }}" hint-placeholder-val="{{ false }}"><div class="stepin" style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<div style="flex:0 1 280px;min-width:220px">
+<div class="win" style="position:relative;width:100%;box-sizing:border-box;border:8px solid #14181F;border-radius:32px;overflow:hidden;background:#fff;aspect-ratio:{{ s.aspect }};box-shadow:0 20px 40px rgba(20,20,40,.18)">
+<sc-if value="{{ s.isSeq }}" hint-placeholder-val="{{ false }}"><sc-if value="{{ auto }}" hint-placeholder-val="{{ true }}"><sc-for list="{{ frames }}" as="f" hint-placeholder-count="6"><img class="{{ f.cls }}" style="--i:{{ f.i }}" src="{{ f.src }}" alt="{{ f.alt }}"></sc-for></sc-if><sc-if value="{{ manual }}" hint-placeholder-val="{{ false }}"><img class="fm" src="{{ curSrc }}" alt="{{ curAlt }}"></sc-if></sc-if>
+<sc-if value="{{ s.isTall }}" hint-placeholder-val="{{ false }}"><div class="sc" style="--end:{{ s.end }}"><img class="tl2" src="{{ s.src }}" alt="{{ s.alt }}"></div></sc-if>
+</div>
+<sc-if value="{{ s.isSeq }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center"><sc-for list="{{ frames }}" as="f" hint-placeholder-count="6"><button type="button" class="dot" onClick="{{ f.pick }}" aria-label="{{ f.label }}" aria-pressed="{{ f.on }}" style="background:{{ f.bg }};color:{{ f.color }}">{{ f.n }}</button></sc-for><button type="button" class="dot" onClick="{{ play }}" aria-pressed="{{ auto }}" style="width:auto;padding:0 12px;background:{{ playBg }};color:{{ playColor }}">{{ playLabel }}</button></div><div style="font-size:13px;color:#6A6A72;margin-top:8px;min-height:20px">{{ frameNote }}</div></sc-if>
+</div>
+<div style="flex:1 1 260px;min-width:0">
+<div class="lbl">Screen {{ s.num }} of 5</div><h3 style="font-weight:500;font-size:26px;letter-spacing:-0.02em;line-height:1.15;margin:4px 0 12px">{{ s.title }}</h3>
+<span style="display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;background:{{ s.chipBg }};margin-bottom:12px">{{ s.chip }}</span>
+<p style="margin:0 0 12px;font-size:16px">{{ s.text }}</p>
+<div style="font-size:14px;font-weight:600;margin-bottom:4px">{{ s.recLabel }}</div><p style="margin:0;font-size:16px">{{ s.rec }}</p>
+</div>
+</div></sc-if></sc-for>
+</div></div>
+<div style="font-size:13px;color:#6A6A72;margin-top:16px">Prototype screens from the March 2023 report.</div></div>
+<div class="lbl" style="margin:72px 0 8px">From findings to recommendations</div>
+<div style="overflow-x:auto;margin-bottom:24px"><table style="border-collapse:collapse;width:100%;min-width:760px"><thead><tr><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">What the test showed</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">What I recommended</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">7 of 12 found the animations and the hotel pop-up overwhelming, and closed the hotel layer straight away.</td><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Reduce the animation of the tabs after booking, and shrink the hotel ad.</td></tr><tr><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">Almost everyone found “Modify your booking”, then hesitated between “See check-in details” and “View travel details”.</td><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Rewrite the two labels so each says what people will find there.</td></tr><tr><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">7 of 12 found seats under “Organise your trip”. 4 looked in “Manage your booking” first, and 1 could not finish.</td><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Offer seats and bags inside “Modify your booking” as well, which also makes them easier to buy.</td></tr><tr><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">2 of 12 said the tabs and the seat and bag buttons did not look clickable.</td><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Give those options a more clickable look and feel.</td></tr><tr><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">All 12 understood Prime, but only 6 noticed what they had already saved with it.</td><td style="vertical-align:top;padding:14px 14px 14px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Show past Prime savings in the Prime tab.</td></tr></tbody></table></div>
+<div class="lbl" style="margin:72px 0 8px">Results</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px"><div style="flex:1 1 240px;min-width:0;background:#F5F5F7;border-radius:16px;padding:24px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;margin-bottom:8px">7 of 12</div><div style="font-size:15px;color:#4A4A52">found the animations and the hotel pop-up overwhelming at first.</div></div><div style="flex:1 1 240px;min-width:0;background:#F5F5F7;border-radius:16px;padding:24px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;margin-bottom:8px">12 of 12</div><div style="font-size:15px;color:#4A4A52">found the tabs and a hotel to book, and understood Prime.</div></div><div style="flex:1 1 240px;min-width:0;background:#F5F5F7;border-radius:16px;padding:24px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;margin-bottom:8px">5 of 5</div><div style="font-size:15px;color:#4A4A52">recommendations were applied by the product team, and the new design shipped as part of the product vision for the upcoming year.</div></div></div>
+<p style="margin:20px 0 0;max-width:760px;font-size:14px;color:#6A6A72"><strong>Limits.</strong> It was an unmoderated test of a prototype with 12 travellers, so it shows where people struggled, not how often it will happen at scale. It covers one scenario, booking a flight. I do not share launch metrics here.</p>
+<div class="lbl" style="margin:72px 0 8px">Facts</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px 40px;padding:20px 0;border-top:1px solid #EAEAEA;border-bottom:1px solid #EAEAEA"><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Company</div><div style="font-weight:600;font-size:16px">eDreams ODIGEO</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Role</div><div style="font-weight:600;font-size:16px">UX Researcher and co-designer</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Team</div><div style="font-weight:600;font-size:16px">Stakeholders named in the research brief</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Methods</div><div style="font-weight:600;font-size:16px">Unmoderated usability test on TryMata, Figma prototype</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Sample</div><div style="font-weight:600;font-size:16px">12 travellers, aged 18 to 54, across Europe</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Platform</div><div style="font-weight:600;font-size:16px">Mobile app</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Time</div><div style="font-weight:600;font-size:16px">March 2023</div></div></div>
+</div>
+</div>
+</template>
+<script src="dc-lite.js"></script>
+<script>
+
+class Component extends DCLogic {
+renderVals() {
+const st = this.state || {};
+const cur = typeof st.step === 'number' ? st.step : 0;
+const auto = st.auto !== false;
+const fr = typeof st.fr === 'number' ? st.fr : 0;
+const F = [
+['images/2cc92708.png', 'Booking confirmed'],
+['images/7863593a.png', 'Organize your trip opens'],
+['images/e9d57615.png', 'The Prime tab'],
+['images/ba1a41bc.png', 'The Hotels tab'],
+['images/f766079b.png', 'Three tabs at the bottom of the confirmation'],
+['images/19a86af8.png', 'Full-screen hotel offer']
+];
+const defs = [
+{ name: 'After paying', title: 'The first seconds after paying', chip: '7 of 12 overwhelmed', chipBg: '#FFE9B8', aspect: '314 / 548', seq: true, text: 'Tabs slide up and a full-screen hotel offer appears. 7 of 12 found the animations and the hotel pop-up overwhelming, and the first thing they did was close it. All 12 knew how to close it.', recLabel: 'What I recommended', rec: 'Reduce the animation of the tabs and shrink the hotel ad.' },
+{ name: 'Manage your booking', title: 'Manage your booking', chip: '10 of 12 modified it', chipBg: '#D8F3DC', aspect: '390 / 700', src: 'images/f63bfaf4.png', alt: 'Manage your booking screen with See check-in details, Change or cancel my trip and View travel details', end: '-62%', text: 'Almost everyone found this area and could modify their booking. They hesitated between \u201cSee check-in details\u201d and \u201cView travel details\u201d, which sit side by side.', recLabel: 'What I recommended', rec: 'Rewrite the two labels so each says what people will find there.' },
+{ name: 'Organize your trip', title: 'Organize your trip', chip: '7 of 12 found seats', chipBg: '#FFE9B8', aspect: '390 / 700', src: 'images/bf040680.png', alt: 'Organize your trip tab with baggage and seat cards, and the Prime and Hotels tabs below', end: '-55%', text: '7 of 12 found seats here. 4 looked in \u201cManage your booking\u201d first, and 1 could not finish. 2 of 12 said the seat and bag buttons did not look clickable.', recLabel: 'What I recommended', rec: 'Offer seats and bags inside \u201cModify your booking\u201d too, and give them a more clickable look.' },
+{ name: 'Prime', title: 'The Prime tab', chip: '6 of 12 noticed savings', chipBg: '#FFE9B8', aspect: '390 / 700', src: 'images/e29992a2.png', alt: 'Prime tab with a line saying what the traveller already saved, benefits and hotel offers', end: '-49%', text: 'All 12 understood what Prime is. Only 6 noticed what they had already saved with it, which sits in a small line under the title.', recLabel: 'What I recommended', rec: 'Show past Prime savings more clearly.' },
+{ name: 'Hotels', title: 'The Hotels tab', chip: '12 of 12 found a hotel', chipBg: '#D8F3DC', aspect: '390 / 700', src: 'images/e4d078f7.png', alt: 'Hotels tab with a limited-time discount, recommended hotels and popular areas on a map', end: '-52%', text: 'All 12 found where to book a hotel and switched between the three tabs without trouble.', recLabel: 'What I kept', rec: 'The tab structure. It worked, so the changes are about what surrounds it.' }
+];
+const goStep = (i) => () => this.setState({ step: i });
+const steps = defs.map((d, i) => {
+const a = i === cur;
+return { num: i + 1, name: d.name, title: d.title, chip: d.chip, chipBg: d.chipBg, aspect: d.aspect, isSeq: !!d.seq, isTall: !d.seq, src: d.src || '', alt: d.alt || '', end: d.end || '0%', text: d.text, recLabel: d.recLabel, rec: d.rec, active: a, btnBg: a ? '#3B30A0' : '#fff', btnColor: a ? '#fff' : '#000', numBg: a ? '#fff' : '#3B30A0', numColor: a ? '#3B30A0' : '#fff', pick: goStep(i) };
+});
+const frames = F.map((f, i) => {
+const on = !auto && i === fr;
+return { i: i, n: i + 1, src: f[0], alt: f[1], cls: i === 0 ? 'fa f' : 'fa', label: 'Frame ' + (i + 1) + ': ' + f[1], on: on, bg: on ? '#3B30A0' : '#fff', color: on ? '#fff' : '#000', pick: () => this.setState({ auto: false, fr: i }) };
+});
+return {
+steps: steps, frames: frames, auto: auto, manual: !auto,
+curSrc: F[fr][0], curAlt: F[fr][1],
+frameNote: auto ? 'Playing all six frames. Pick a number to stop on one.' : 'Frame ' + (fr + 1) + ': ' + F[fr][1],
+play: () => this.setState({ auto: !auto }),
+playLabel: auto ? 'Playing' : 'Play',
+playBg: auto ? '#3B30A0' : '#fff', playColor: auto ? '#fff' : '#000'
+};
+}
+}
+
+dcMount(Component);
+</script>
+</body>
+</html>

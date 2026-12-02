@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – Omnichannel booking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:inherit;text-decoration:none}
+.lbl{font-size:14px;color:#6A6A72}
+.h2{font-weight:500;font-size:36px;letter-spacing:-0.02em;line-height:1.1;margin:0 0 20px}
+.h3{font-weight:500;font-size:24px;letter-spacing:-0.02em;line-height:1.15;margin:4px 0 12px}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;margin-right:6px;margin-bottom:6px}
+.stop{background:#fff;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;white-space:nowrap}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#F5F5F7;border-radius:16px;padding:16px 20px;transition:transform .25s ease,background .25s ease}
+.path:hover{transform:translateX(6px);background:#ECECF0}
+.arr{font-size:18px;color:#6A6A72}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,20,40,.12)}
+.back{display:inline-block;transition:transform .2s ease}
+.back:hover{transform:translateX(-4px)}
+a:focus-visible,button:focus-visible{outline:3px solid #3B3BF5;outline-offset:3px;border-radius:8px}
+.tg{border:0;border-radius:999px;padding:10px 20px;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;transition:background .25s ease,color .25s ease}
+.bp{transition:background .4s ease}
+.tp{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-radius:14px;padding:18px 20px;font-size:16px;font-weight:600;box-shadow:0 4px 14px rgba(20,20,40,.06);transition:transform .25s ease,box-shadow .25s ease}
+.tp:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,20,40,.12)}
+@media (prefers-reduced-motion:reduce){.tp{transition:none}}
+@keyframes enter{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){.enter{animation:enter .5s ease both}}
+@media (prefers-reduced-motion:reduce){.path,.card,.back{transition:none}}@keyframes revealUp{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){figure,img:not(figure img){animation:revealUp linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+<div style="background:#fff;color:#000;font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.5">
+<div class="enter" style="max-width:1100px;margin:0 auto;padding:32px 16px 120px;box-sizing:border-box">
+<a class="back" href="index.html" style="font-size:15px;font-weight:500">← All work</a>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid #EAEAEA;padding-top:14px;font-size:14px;margin-top:40px"><span>eDreams ODIGEO</span><span>Desk research, In-depth interviews, Quantitative survey</span><span>Apr 2022</span></div>
+<h1 style="margin:32px 0 20px;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.03em">A booking journey with no single channel</h1>
+<p style="margin:0 0 40px;max-width:700px;font-size:20px">I established the whole research project and its design to find out why customers book with the airline instead of an online travel agency. It showed that people use both in the same purchase, and that what holds them back from the agency is not knowing who helps when something goes wrong.</p>
+<div class="lbl" style="margin:48px 0 8px">Challenge</div>
+<p style="margin:0 0 16px;max-width:720px">After two years of pandemic, the company did not know whether booking habits had changed, or why so many customers booked directly with the airline instead of an online travel agency (OTA).</p>
+<p style="margin:0 0 16px;max-width:720px">The decision to inform was where to invest to win trust and bookings: price, customer support, usability or the offer. Rather than assume it was only price, I designed the study around four questions:</p>
+<div class="lbl" style="margin:48px 0 8px">What I did</div>
+<div style="border-bottom:1px solid #EAEAEA"><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">1</span><div style="font-size:17px;max-width:760px">Wrote the brief, set the scope and built the study around trust and customer support as well as price.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">2</span><div style="font-size:17px;max-width:760px">Started with desk research on forums and travel sites, to see what to look for.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">3</span><div style="font-size:17px;max-width:760px">Designed 12 interviews, six in France and six in Spain. Agencies ran the fieldwork, in languages I do not speak.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">4</span><div style="font-size:17px;max-width:760px">Designed the online survey of 1,008 people across Europe, with quotas for people who book only with airlines and only with OTAs, so the groups could be compared fairly.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">5</span><div style="font-size:17px;max-width:760px">Put what each method said together into one picture of how customers move between channels.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">6</span><div style="font-size:17px;max-width:760px">Worked on the search and purchase flows for the A/B tests: reviews in different positions on the screen.</div></div></div>
+<div class="lbl" style="margin:48px 0 8px">What I found</div>
+<h2 class="h2">The customer does not pick one channel</h2>
+<p style="margin:0 0 20px;max-width:720px">The same person uses different routes depending on the trip. Four strategies came up, depending on the time available, the price of the ticket and how well they knew the destination.</p>
+<div style="display:flex;flex-direction:column;gap:10px;max-width:760px;margin-bottom:28px">
+<div class="path"><span class="stop">Airline</span><span class="arr">→</span><span class="stop">Airline</span><span style="font-size:14px;color:#4A4A52;margin-left:8px">Search and buy with the airline</span></div>
+<div class="path"><span class="stop" style="background:#BFE3FF">Agency</span><span class="arr">→</span><span class="stop">Airline</span><span style="font-size:14px;color:#4A4A52;margin-left:8px">Search with an OTA, buy with the airline</span></div>
+<div class="path"><span class="stop">Airline</span><span class="arr">→</span><span class="stop" style="background:#BFE3FF">Agency</span><span class="arr">→</span><span class="stop">Airline</span><span style="font-size:14px;color:#4A4A52;margin-left:8px">Airline first, OTA to check the best price</span></div>
+<div class="path"><span class="stop" style="background:#BFE3FF">Agency</span><span class="arr">→</span><span class="stop" style="background:#BFE3FF">Agency</span><span style="font-size:14px;color:#4A4A52;margin-left:8px">OTA from start to finish</span></div>
+</div>
+<ul style="margin:0 0 20px;padding-left:20px;max-width:720px"><li style="margin-bottom:8px"><b>The agency is strong at searching and weak at closing.</b> People who do not know which airlines fly to a destination start with the agency, but many finish with the airline because it feels safer.</li><li style="margin-bottom:8px"><b>What holds back the purchase is what happens after it.</b> People do not know who handles check-in, a change or a refund, or which channel to ask for help. With the airline they do. Responsibility is blurred.</li><li style="margin-bottom:8px"><b>Trust and the final price.</b> The suspicion of hidden fees and of a first price that is not the final one weighs more than the price itself. A confusing flow with pop-ups and many steps adds to the distrust.</li><li style="margin-bottom:8px"><b>Price moves the decision, but it is not the main barrier.</b> Trust and clear support held back booking with the agency, and a discount does not fix that.</li><li style="margin-bottom:8px"><b>The offer sets the agency apart.</b> More flights and more options are an agency strength and an airline weakness, and were poorly communicated.</li></ul>
+<div class="lbl" style="margin:48px 0 8px">Results</div>
+<h2 class="h2">Three changes to the booking experience</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:0 0 8px">
+<div class="card" style="flex:1 1 260px;min-width:0;background:#D8F3DC;padding:22px 24px;box-sizing:border-box"><div style="font-size:13px;font-weight:600;margin-bottom:6px">1</div><div style="font-weight:600;font-size:19px;margin-bottom:8px;line-height:1.2">Support visible before and after booking</div><div style="font-size:15px">Every booking has a customer support contact attached, and the same contact appears before booking, to give confidence to people still deciding.</div></div>
+<div class="card" style="flex:1 1 260px;min-width:0;background:#FFE9B8;padding:22px 24px;box-sizing:border-box"><div style="font-size:13px;font-weight:600;margin-bottom:6px">2</div><div style="font-weight:600;font-size:19px;margin-bottom:8px;line-height:1.2">Who owns each step</div><div style="font-size:15px">The booking design shows who is responsible for each step and who helps, the agency or the airline. This answers the confusion the interviews showed.</div></div>
+<div class="card" style="flex:1 1 260px;min-width:0;background:#C9D6FF;padding:22px 24px;box-sizing:border-box"><div style="font-size:13px;font-weight:600;margin-bottom:6px">3</div><div style="font-weight:600;font-size:19px;margin-bottom:8px;line-height:1.2">A/B tests of several versions</div><div style="font-size:15px">Versions with customer reviews in focus, and with the agency’s value in focus, mainly the variety of flights.</div></div></div>
+<p style="margin:16px 0 0;max-width:720px">My contribution to the tests was in the search and purchase flows: reviews in different positions on the screen, to see whether finding them faster speeds up the purchase.</p>
+<div style="background:#F5F5F7;border-radius:20px;padding:28px;margin:40px 0 0;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:8px"><div><div class="lbl">Illustrative service blueprint</div><h3 class="h3" style="margin:4px 0 0">Where the handoff gets lost</h3></div>
+<div style="display:flex;gap:6px;background:#fff;border-radius:999px;padding:4px"><button type="button" class="tg" onClick="{{ showBefore }}" aria-pressed="{{ isBefore }}" style="background:{{ beforeBg }};color:{{ beforeColor }}">Before the changes</button><button type="button" class="tg" onClick="{{ showAfter }}" aria-pressed="{{ isAfter }}" style="background:{{ afterBg }};color:{{ afterColor }}">After the changes</button></div></div>
+<p style="margin:0 0 20px;max-width:720px;font-size:15px;color:#4A4A52">A simplified redraw of the service blueprint from the workshop described below, made for this portfolio. It is not the original eDreams document. Switch between the two views to see what the three changes address.</p>
+<div style="overflow-x:auto"><div style="min-width:780px">
+<div style="display:grid;grid-template-columns:130px repeat(4,minmax(150px,1fr));gap:8px;margin-bottom:8px"><div></div><sc-for list="{{ phases }}" as="p" hint-placeholder-count="4"><div style="font-weight:600;font-size:14px;padding:8px 12px;border-bottom:2px solid #000">{{ p }}</div></sc-for></div>
+<sc-for list="{{ lanes }}" as="lane" hint-placeholder-count="8"><sc-if value="{{ lane.isLine }}" hint-placeholder-val="{{ false }}"><div style="display:flex;align-items:center;gap:10px;margin:2px 0 10px"><div style="flex:0 0 130px;font-size:12px;font-style:italic;color:#6A6A72;padding:0 4px">{{ lane.name }}</div><div style="flex:1 1 auto;border-top:1.5px dashed #9A9AA2"></div></div></sc-if><sc-if value="{{ lane.notLine }}" hint-placeholder-val="{{ true }}"><div style="display:grid;grid-template-columns:130px repeat(4,minmax(150px,1fr));gap:8px;margin-bottom:8px"><div style="font-size:13px;font-weight:600;color:#4A4A52;padding:12px 4px;align-self:center">{{ lane.name }}</div><sc-for list="{{ lane.cells }}" as="c" hint-placeholder-count="4"><div class="bp" style="background:{{ c.bg }};border-radius:12px;padding:12px;font-size:14px;line-height:1.35;min-height:44px">{{ c.t }}</div></sc-for></div></sc-if></sc-for>
+</div></div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:13px;color:#4A4A52"><span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#FFD7B8;margin-right:6px"></span>Where responsibility is blurred</span><span><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#D8F3DC;margin-right:6px"></span>Addressed by the changes</span></div>
+</div>
+<div style="background:#F5F5F7;border-radius:20px;padding:28px;margin:24px 0 0;box-sizing:border-box">
+<div class="lbl">Support topics</div><h3 class="h3" style="margin:4px 0 8px">Support grouped by what the report showed</h3>
+<p style="margin:0 0 20px;max-width:720px;font-size:15px;color:#4A4A52">These are the key areas the customer support help was grouped into, based on the insights from the report. A simplified wireframe redrawn from the platform; the real screen is not shown.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+<div class="tp"><span>Cancellation</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+<div class="tp"><span>Modification</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+<div class="tp"><span>Baggage</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+<div class="tp"><span>Check-in</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+<div class="tp"><span>Hotel</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+<div class="tp"><span>Trains</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+<div class="tp"><span>More</span><span aria-hidden="true" style="color:#3B30A0">›</span></div>
+</div>
+</div>
+<div class="lbl" style="margin:48px 0 8px">Limits</div>
+<p style="margin:0 0 16px;max-width:720px">What I can stand behind is the three changes above, which came directly from the study. I am not allowed to share the results of the A/B tests, so I do not quote any numbers from them. In an interview I can go through each decision and the finding behind it.</p>
+<div style="border:1.5px solid #000;border-radius:16px;padding:20px 24px;margin:20px 0 0;max-width:760px;box-sizing:border-box"><div style="font-weight:600;margin-bottom:6px">How the changes were shaped, and what I would do next</div><div style="font-size:16px;margin-bottom:12px">The service blueprint was developed in a workshop with the key teams involved in adapting the changes from the research report: product, business managers, product designers and customer support leaders. Before, customer support was one list of general help topics by customer problem, with no grouping by area. The areas were then grouped from the report’s insights into the topics that exist today on the platform, shown above in the support topics.</div><div style="font-size:16px"><b>Next:</b> measure confidence before and after booking with one simple indicator, such as confidence in getting help if something goes wrong. Track the support channel used and the time to resolve, to see whether the clarity reduces repeat contacts.</div></div>
+<div class="lbl" style="margin:48px 0 8px">Facts</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px 40px;padding:20px 0;border-top:1px solid #EAEAEA;border-bottom:1px solid #EAEAEA"><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Company</div><div style="font-weight:600;font-size:16px">eDreams ODIGEO</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Role</div><div style="font-weight:600;font-size:16px">Senior UX Researcher: established the research project and its design, from the brief to the questions</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Team</div><div style="font-weight:600;font-size:16px">External research agencies ran the fieldwork; product, business managers, product designers and customer support leaders in the workshop</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Methods</div><div style="font-weight:600;font-size:16px">Desk research, 12 in-depth interviews, online survey</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Sample</div><div style="font-weight:600;font-size:16px">12 travellers in France and Spain, 1,008 people in the survey</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Time</div><div style="font-weight:600;font-size:16px">Apr 2022</div></div></div>
+</div>
+</div>
+</template>
+<script src="dc-lite.js"></script>
+<script>
+
+class Component extends DCLogic {
+renderVals() {
+const after = !!(this.state && this.state.after);
+const W = '#fff', P = '#FFD7B8', G = '#D8F3DC';
+const c = (t, bg) => ({ t: t, bg: bg || W });
+const L = (name) => ({ name: name, isLine: true, notLine: false, cells: [] });
+const R = (name, cells) => ({ name: name, isLine: false, notLine: true, cells: cells });
+const lanes = [
+R('Physical evidence', [
+c('Results page with many flights and options'),
+after ? c('Support contact on the page, before booking', G) : c('Booking flow with pop-ups and many steps', P),
+after ? c('Owner shown on each step', G) : c('Booking page does not show who handles what', P),
+after ? c('Support contact on the booking', G) : c('Support contact hard to find', P)
+]),
+R('Customer actions', [
+c('Compares flights and prices. Asks: which airlines fly there?'),
+c('Enters details and watches for extra fees. Asks: is this the final price?'),
+c('Needs a change, a refund or check-in. Asks: who handles this?'),
+c('Looks for who to contact. Asks: where do I get help?')
+]),
+L('Line of interaction'),
+R('Front-stage (visible to the customer)', [
+c('Agency shows flights from different airlines'),
+after ? c('Support contact shown before booking', G) : c('No support contact before booking', P),
+after ? c('Step says who owns it: agency or airline', G) : c('Customer cannot tell who owns the step', P),
+after ? c('Support helps, tied to the booking', G) : c('Customer has to find the right channel', P)
+]),
+L('Line of visibility'),
+R('Back-stage (hidden from the customer)', [
+c('Flight options gathered from airlines'),
+c('Booking passed to the airline'),
+after ? c('Handoff to the airline named in the step', G) : c('Handoff between agency and airline is unclear', P),
+after ? c('Support named as the helper', G) : c('Unclear who picks up the request', P)
+]),
+L('Line of internal interaction'),
+R('Support processes', [
+c('Airline fares and availability'),
+c('Final price including fees'),
+c('Airline change and refund rules'),
+c('Customer support team')
+])
+];
+return {
+phases: ['Search', 'Book', 'Something changes', 'Ask for help'],
+lanes: lanes,
+isBefore: !after, isAfter: after,
+beforeBg: after ? 'transparent' : '#000', beforeColor: after ? '#000' : '#fff',
+afterBg: after ? '#000' : 'transparent', afterColor: after ? '#fff' : '#000',
+showBefore: () => this.setState({ after: false }),
+showAfter: () => this.setState({ after: true })
+};
+}
+}
+
+dcMount(Component);
+</script>
+</body>
+</html>

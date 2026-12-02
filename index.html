@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrícia Falcão – UX portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.pill:hover{background:#E8E8EA !important}
+.cta:hover{background:#2B2BD6 !important}
+html{scroll-behavior:smooth}
+sc-if{display:contents}
+.card{transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(20,20,40,.12)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tickrow{display:flex;width:max-content;white-space:nowrap}
+@keyframes mtsl{0%{opacity:0}3.67%{opacity:1}16.67%{opacity:1}20.33%{opacity:0}100%{opacity:0}}
+.mtf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0}
+.mtf.f{opacity:1}
+@media (prefers-reduced-motion:no-preference){.mtf{--st:2.4s;animation:mtsl calc(var(--st)*6) ease-in-out infinite;animation-fill-mode:backwards;animation-delay:calc(var(--i)*var(--st))}}
+@media (prefers-reduced-motion:no-preference){.tickrow{animation:tick 45s linear infinite}.tickwrap:hover .tickrow{animation-play-state:paused}}
+.tickrow span{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#4A4A52;padding:0 20px}
+.tickrow span::before{content:"·";margin-right:40px;color:#3B3BF5}
+a:focus-visible,button:focus-visible{outline:3px solid #3B3BF5;outline-offset:3px;border-radius:8px}
+.nl{position:relative;padding:4px 0}
+.nl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#3B3BF5;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nl:hover::after{transform:scaleX(1)}
+.pill{transition:background .2s ease,transform .2s ease}
+.pill:hover{transform:translateY(-2px)}
+.pill span:last-child{display:inline-block;transition:transform .2s ease}
+.pill:hover span:last-child{transform:translateX(6px)}
+.cta{transition:background .2s ease,transform .2s ease}
+.cta:hover{transform:translateY(-1px)}
+.chip{display:inline-block;background:#F2F2F4;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:500;transition:background .2s ease,color .2s ease,transform .2s ease}
+.chip:hover{background:#3B3BF5;color:#fff;transform:translateY(-2px)}
+.tl{background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;background-size:0 3px;transition:background-size .3s ease;padding-bottom:4px}
+.tl:hover{background-size:100% 3px}
+.vis{border-radius:20px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.vis:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(20,20,40,.14)}
+.vis img{transition:transform .35s ease}
+.vis:hover img{transform:scale(1.03)}
+.tgl{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:#F2F2F4;border:0;border-radius:999px;padding:8px 14px;font-family:inherit;font-size:14px;font-weight:500;color:#000;cursor:pointer;transition:background .2s ease}
+.tgl:hover{background:#E4E4E8}
+.copy{border:1.5px solid #000;background:#fff;color:#000;border-radius:12px;padding:8px 16px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;transition:background .2s ease,color .2s ease}
+.copy:hover{background:#000;color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(26,158,63,.5)}100%{box-shadow:0 0 0 12px rgba(26,158,63,0)}}
+@keyframes rise{from{opacity:0;translate:0 32px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pulse 2s ease-out infinite}
+.gl{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;padding:16px 0;border-top:1px solid #DCDCE0;transition:padding .25s ease,background .25s ease}
+.gl:hover{padding-left:12px;background:#fff}
+.gl:hover .gn{color:#3B3BF5}
+.sk{display:inline-block;background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;margin:0 6px 8px 0}}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.vis{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vis,.pill,.chip,.cta{transition:none}}
+@keyframes sl3{0%{opacity:0}7.33%{opacity:1}33.33%{opacity:1}40.67%{opacity:0}100%{opacity:0}}@keyframes tp3{0%,15%{opacity:0;scale:.85}20%{opacity:.6;scale:1}28.33%{opacity:.35;scale:1.12}32.67%{opacity:0;scale:1.18}100%{opacity:0}}@keyframes sl4{0%{opacity:0}5.5%{opacity:1}25%{opacity:1}30.5%{opacity:0}100%{opacity:0}}@keyframes tp4{0%,11.25%{opacity:0;scale:.85}15%{opacity:.6;scale:1}21.25%{opacity:.35;scale:1.12}24.5%{opacity:0;scale:1.18}100%{opacity:0}}@keyframes sl5{0%{opacity:0}4.4%{opacity:1}20%{opacity:1}24.4%{opacity:0}100%{opacity:0}}@keyframes tp5{0%,9%{opacity:0;scale:.85}12%{opacity:.6;scale:1}17%{opacity:.35;scale:1.12}19.6%{opacity:0;scale:1.18}100%{opacity:0}}
+.cvr{position:relative;width:100%;height:100%;overflow:hidden}
+.s{position:absolute;opacity:0}
+.s.f{opacity:1}
+.ph{position:absolute;top:0;bottom:0;left:50%;aspect-ratio:390/844;translate:-50% 0;border-radius:12px;box-shadow:0 14px 30px rgba(20,20,40,.18);background:#fff;overflow:hidden}
+.pw{position:absolute;left:0;top:0;width:100%;aspect-ratio:1024/720;border-radius:12px;overflow:hidden;border:1px solid #D5E5D5;background:#fff;box-sizing:border-box}
+.ph .s,.pw .s{inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.im{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0}
+.im.f{opacity:1}
+.im img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px;filter:drop-shadow(0 12px 18px rgba(20,20,40,.2))}
+.cp{position:absolute;left:0;bottom:0;background:rgba(255,255,255,.92);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;color:#1F1F26;opacity:0;white-space:nowrap}
+.cp.f{opacity:1}
+.tap{position:absolute;width:26px;height:26px;border-radius:50%;border:2px solid rgba(59,59,245,.55);background:rgba(59,59,245,.12);translate:-50% -50%;opacity:0;pointer-events:none}
+.hl{transition:none}
+.bp{display:grid}.bp span{grid-area:1/1}.bp span+span{opacity:0}
+@keyframes hlk2{0%{scale:1;translate:0 0}8%{scale:1.03;translate:0 -2px}22%{scale:1.03;translate:0 -2px}30%,100%{scale:1;translate:0 0}}
+@keyframes fxk{0%,30%{background:#FFD7B8}50%,80%{background:#D8F3DC}100%{background:#FFD7B8}}
+@keyframes bp1{0%,30%{opacity:1}50%,80%{opacity:0}100%{opacity:1}}
+@keyframes bp2{0%,30%{opacity:0}50%,80%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.cvr{--st:3s}
+.s,.im,.cp{animation-fill-mode:backwards;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-delay:calc(var(--i)*var(--st))}
+.tap{animation-fill-mode:backwards;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-delay:calc(var(--i)*var(--st))}
+.c3 .s,.c3 .im,.c3 .cp{animation-name:sl3;animation-duration:calc(var(--st)*3)}
+.c4 .s,.c4 .im,.c4 .cp{animation-name:sl4;animation-duration:calc(var(--st)*4)}
+.c5 .s,.c5 .im,.c5 .cp{animation-name:sl5;animation-duration:calc(var(--st)*5)}
+.c3 .tap{animation-name:tp3;animation-duration:calc(var(--st)*3)}
+.c4 .tap{animation-name:tp4;animation-duration:calc(var(--st)*4)}
+.hl{animation:hlk2 6s ease-in-out infinite;animation-delay:calc(var(--i)*1.5s)}
+.fx{animation:fxk 5.5s ease-in-out infinite}
+.bp span{animation:bp1 5.5s ease-in-out infinite}.bp span+span{animation-name:bp2}
+}
+.bp4{display:grid}.bp4 span{grid-area:1/1;opacity:0}.bp4 span:first-child{opacity:1}
+.own,.sup{opacity:0}
+@keyframes cap1{0%,20%{opacity:1}24%,96%{opacity:0}100%{opacity:1}}
+@keyframes cap2{0%,24%{opacity:0}28%,46%{opacity:1}50%,100%{opacity:0}}
+@keyframes cap3{0%,50%{opacity:0}54%,72%{opacity:1}76%,100%{opacity:0}}
+@keyframes cap4{0%,76%{opacity:0}80%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes ownk{0%,24%{opacity:0;translate:0 6px}30%,94%{opacity:1;translate:0 0}100%{opacity:0;translate:0 0}}
+@keyframes supk{0%,50%{opacity:0;translate:0 6px}56%,94%{opacity:1;translate:0 0}100%{opacity:0;translate:0 0}}
+@keyframes fxk7{0%,76%{background:#FFD7B8}84%,94%{background:#D8F3DC}100%{background:#FFD7B8}}
+@media (prefers-reduced-motion:no-preference){
+.bp4 span{animation:cap1 7s ease-in-out infinite}.bp4 span:nth-child(2){animation-name:cap2}.bp4 span:nth-child(3){animation-name:cap3}.bp4 span:nth-child(4){animation-name:cap4}
+.own{animation:ownk 7s ease-in-out infinite;animation-delay:calc(var(--i)*.15s)}
+.sup{animation:supk 7s ease-in-out infinite}
+.fx{animation:fxk7 7s ease-in-out infinite}
+}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+<div style="background:#FFFFFF;color:#000;font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.45">
+
+<!-- header -->
+<header style="position:sticky;top:0;z-index:10;background:rgba(255,255,255,0.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #EAEAEA">
+<div style="max-width:1200px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;box-sizing:border-box">
+<a href="#top" style="display:flex;align-items:center;gap:12px">
+<img src="images/aa57dadb.jpg" alt="Patrícia Falcão" style="width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:center 30%;display:block;flex:none">
+<div style="line-height:1.2"><div style="font-weight:600;font-size:15px">Patrícia Falcão</div><div style="font-size:13px">Product Researcher. UX Designer. Strategist</div><div style="font-size:13px;font-weight:500;color:#3B3BF5">NN/g UX Master Certified</div></div>
+</a>
+<nav style="display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;font-size:15px;font-weight:500">
+<a class="nl" href="#work">Work</a>
+<a class="nl" href="#experience">Experience</a>
+<a class="nl" href="https://www.linkedin.com/in/patriciarvfalcao/">LinkedIn</a>
+<a class="cta" href="#contact" style="background:#3B3BF5;color:#fff;padding:12px 20px;border-radius:12px">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<main id="top" style="max-width:1200px;margin:0 auto;padding:0 16px;box-sizing:border-box">
+
+<!-- lead -->
+<section style="padding:72px 0 64px">
+<img src="images/aa57dadb.jpg" alt="Portrait of Patrícia Falcão" style="width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:center 30%;display:block;margin:0 0 32px">
+<div style="font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#3B3BF5;margin:0 0 20px">Hi, I’m Patrícia Falcão.</div>
+<h1 style="margin:0;font-weight:500;font-size:72px;line-height:1.02;letter-spacing:-0.035em;max-width:1000px">Product Researcher. UX Designer. Strategist.</h1>
+<p style="margin:32px 0 0;font-size:22px;line-height:1.4;max-width:820px">Connecting research and design for 11+ years across marketplaces, travel, e-commerce and SaaS. Currently at <b>PandaDoc.&nbsp;</b>Previously at&nbsp;<b>Printify</b>, <b>eDreams ODIGEO</b> and <b>OLX Group.&nbsp;</b><span style="color: rgb(59, 59, 245); font-size: 13px; background-color: rgba(255, 255, 255, 0.92)"><b>NN/g UX Master Certified</b></span></p>
+<p style="margin:16px 0 0;font-size:18px;line-height:1.4;max-width:820px;color:#2B2B31">I research how people really behave, use it to help shape product strategy, then design and test the experience that follows.</p>
+<p style="margin:16px 0 0;font-size:15px;color:#6A6A72;max-width:720px">Much of this work was done under non-disclosure agreements, so each case shows only the screens I am allowed to share. I am happy to walk through any project in more detail in an interview.</p>
+</section>
+
+
+
+<!-- at a glance -->
+<section aria-label="Core skills" class="tickwrap" style="overflow:hidden;border-top:1px solid #EAEAEA;border-bottom:1px solid #EAEAEA;padding:20px 0;margin:0 0 96px">
+<div class="tickrow"><span>Interviews</span><span>Surveys</span><span>Usability and concept testing</span><span>Mixed methods</span><span>Insight synthesis</span><span>Service blueprints</span><span>Journey maps</span><span>Workshops and prioritisation</span><span>Research roadmaps</span><span>UX and UI design</span><span>Prototyping in Figma and with AI</span><span>Design systems</span><span>AI-assisted research workflows</span><span>Research operations</span><span aria-hidden="true">Interviews</span><span aria-hidden="true">Surveys</span><span aria-hidden="true">Usability and concept testing</span><span aria-hidden="true">Mixed methods</span><span aria-hidden="true">Insight synthesis</span><span aria-hidden="true">Service blueprints</span><span aria-hidden="true">Journey maps</span><span aria-hidden="true">Workshops and prioritisation</span><span aria-hidden="true">Research roadmaps</span><span aria-hidden="true">UX and UI design</span><span aria-hidden="true">Prototyping in Figma and with AI</span><span aria-hidden="true">Design systems</span><span aria-hidden="true">AI-assisted research workflows</span><span aria-hidden="true">Research operations</span></div>
+</section>
+
+<!-- filter -->
+<div id="work" style="position:relative;top:-180px;height:0"></div>
+<div role="group" aria-label="Filter projects" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 48px">
+<span style="font-size:14px;color:#6A6A72;margin-right:6px">Show</span>
+<sc-if value="{{ isAll }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="true" onClick="{{ setAll }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#000;color:#fff">All</button></sc-if>
+<sc-if value="{{ notAll }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="false" onClick="{{ setAll }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#F2F2F4;color:#000">All</button></sc-if>
+<sc-if value="{{ isRes }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="true" onClick="{{ setRes }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#000;color:#fff">Research</button></sc-if>
+<sc-if value="{{ notRes }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="false" onClick="{{ setRes }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#F2F2F4;color:#000">Research</button></sc-if>
+<sc-if value="{{ isDes }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="true" onClick="{{ setDes }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#000;color:#fff">Design</button></sc-if>
+<sc-if value="{{ notDes }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="false" onClick="{{ setDes }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#F2F2F4;color:#000">Design</button></sc-if>
+<sc-if value="{{ isAi }}" hint-placeholder-val="{{ false }}"><button type="button" aria-pressed="true" onClick="{{ setAi }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#000;color:#fff">Built with AI</button></sc-if>
+<sc-if value="{{ notAi }}" hint-placeholder-val="{{ true }}"><button type="button" aria-pressed="false" onClick="{{ setAi }}" style="border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;background:#F2F2F4;color:#000">Built with AI</button></sc-if>
+</div>
+
+<!-- cases -->
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:32px;align-items:stretch;margin-bottom:96px">
+<sc-if value="{{ showTrust }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-Trust.html" aria-label="When people trust AI to review a contract" style="display:flex;gap:14px;justify-content:center;align-items:center;background:linear-gradient(135deg,#D9D4FF 0%,#C4BBFF 100%);height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div class="cvr c5" style="--st:2.2s"><div class="im f" style="--i:0"><img src="images/1bfaf6cd.png" alt="Step 1 wireframe: summary"></div><div class="im" style="--i:1"><img src="images/9f70b824.png" alt="Step 2 wireframe: no history, asks for an upload"></div><div class="im" style="--i:2"><img src="images/bd7d6f41.png" alt="Step 3 wireframe: AI comment with the source text beside it"></div><div class="im" style="--i:3"><img src="images/e5222ccb.png" alt="Step 4 wireframe: accept, ask or escalate"></div><div class="im" style="--i:4"><img src="images/80e814cf.png" alt="Step 5 wireframe: AI-suggested edit"></div><span class="cp f" style="--i:0">Step 1 · Summary</span><span class="cp" style="--i:1">Step 2 · Upload or history</span><span class="cp" style="--i:2">Step 3 · Evidence</span><span class="cp" style="--i:3">Step 4 · Accept, ask, escalate</span><span class="cp" style="--i:4">Step 5 · AI edits</span></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Research</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Design</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52;border-color:#3B3BF5;color:#3B3BF5">Built with AI</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2026</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">PandaDoc · Research lead and co-designer</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-Trust.html">When people trust AI to review a contract</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">I led the research and co-designed the screens for a five-step AI contract-review concept: 14 interviews, a verdict on every screen, and a prototype built with the design system and AI.</p>
+<div style="margin:20px 0 0;border-left:3px solid #3B3BF5;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">People turned out not to adopt AI by climbing a ladder in order, as stakeholders had assumed, so the teams building on that ladder paused, and steps 1 to 4 are now tested with the business’s closest customers.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-Trust.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+<sc-if value="{{ showPrintify }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-Profitability.html" aria-label="Helping merchants see their real profit" style="display:flex;gap:14px;justify-content:center;align-items:center;background:#E7F6E7;height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div class="cvr c3" style="--st:2.4s"><div class="pw"><img class="s f" style="--i:0" src="images/866c7780.png" alt="Dashboard banner announcing a cashback offer"><img class="s" style="--i:1" src="images/3026bd55.png" alt="Rewards page with the cashback offer details"><img class="s" style="--i:2" src="images/d7e36794.png" alt="Rewards page after activation"><i class="tap" style="left:29.9%;top:53.4%;--i:0"></i><i class="tap" style="left:90.1%;top:41.7%;--i:1"></i></div><span class="cp f" style="--i:0">Discover: see the offer</span><span class="cp" style="--i:1">Learn: activate it</span><span class="cp" style="--i:2">Track: your progress</span></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Research</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Design</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2024</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">Printify · Research lead and co-designer</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-Profitability.html">Helping merchants see their real profit</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">Merchants did not know which cashback offers they had or what they were worth. I led the research and co-designed the flow, with a progress tracker and the profit each cashback adds.</p>
+<div style="margin:20px 0 0;border-left:3px solid #3B3BF5;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">Cashback enrolment increased significantly (+14.3%) within three months of launch, and the experience is still live.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-Profitability.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+<sc-if value="{{ showOtomoto }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-Otomoto.html" aria-label="A price rating buyers understand and sellers accept" style="display:flex;gap:14px;justify-content:center;align-items:center;background:#BFE3FF;height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div class="cvr c3" style="--st:2.4s"><div class="im f" style="--i:0"><img src="images/c181f498.png" alt="Listing with the dollar symbol"></div><div class="im" style="--i:1"><img src="images/b83bbda0.png" alt="Listing with the speedometer symbol"></div><div class="im" style="--i:2"><img src="images/0120e12f.png" alt="Half-dial price chart on the ad page"></div><span class="cp f" style="--i:0">Dollar symbol</span><span class="cp" style="--i:1">Speedometer symbol</span><span class="cp" style="--i:2">Half-dial price chart</span></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Research</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Design</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2019</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">OLX Group · UX designer and researcher</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-Otomoto.html">A price rating buyers understand and sellers accept</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">For OLX Motors (Otomoto, Autovit and Standvirtual), I co-designed the prototype and ran three interview waves to iterate a price indicator, after buyers misread the first designs: coloured boxes and a dollar sign.</p>
+<div style="margin:20px 0 0;border-left:3px solid #3B3BF5;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">Buyers can now tell at a glance whether a car’s price is below, within or above the market average. After testing, they found it useful and stated that it is now easier to skim, and it is still live.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-Otomoto.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+<sc-if value="{{ showAttr }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-Attributes.html" aria-label="A merchant survey that changed what Printify prioritised" style="display:flex;gap:14px;justify-content:center;align-items:center;background:linear-gradient(135deg,#C9F0E6 0%,#A8E6D3 100%);height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%"><div class="hl" style="--i:0;background:#0F5C4A;color:#fff;border-radius:14px;padding:14px 16px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.03em;line-height:1">New</div><div style="font-size:12px;margin-top:6px;line-height:1.3">priority support team for high-value merchants</div></div><div class="hl" style="--i:1;background:#0F5C4A;color:#fff;border-radius:14px;padding:14px 16px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.03em;line-height:1">3</div><div style="font-size:12px;margin-top:6px;line-height:1.3">shipping initiatives launched</div></div><div class="hl" style="--i:2;background:#0F5C4A;color:#fff;border-radius:14px;padding:14px 16px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.03em;line-height:1">+11%</div><div style="font-size:12px;margin-top:6px;line-height:1.3">support satisfaction rose in the following year</div></div><div class="hl" style="--i:3;background:#0F5C4A;color:#fff;border-radius:14px;padding:14px 16px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.03em;line-height:1">2025</div><div style="font-size:12px;margin-top:6px;line-height:1.3">priorities changed and product teams restructured</div></div></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Research</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2023–2024</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">Printify · Ran the survey and took it to leadership</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-Attributes.html">A merchant survey that changed what Printify prioritised</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">I ran the survey two years in a row, in-house in 2023 and with a research agency in 2024, and took the results to senior leadership.</p>
+<div style="margin:20px 0 0;border-left:3px solid #3B3BF5;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">The survey changed the 2025 priorities and led to a priority support team, a new segmentation strategy and three shipping initiatives.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-Attributes.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+<sc-if value="{{ showEdreams }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-Omnichannel.html" aria-label="A booking journey with no single channel" style="display:flex;gap:14px;justify-content:center;align-items:center;background:#FFE9B8;height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div style="background:#fff;border-radius:16px;padding:18px;width:100%;box-sizing:border-box"><div class="bp4" style="font-size:12px;color:#6A6A72;margin-bottom:2px"><span>Before the changes</span><span>Change 1: who owns each step</span><span>Change 2: support before and after booking</span><span>After the changes</span></div><div style="font-weight:600;font-size:17px;margin-bottom:12px">Where the handoff gets lost</div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px"><div class="" style="background:#fff;border-radius:8px;padding:8px;font-size:12px;font-weight:600;line-height:1.25;border-bottom:2px solid #000">Search</div><div class="fx " style="background:#FFD7B8;border-radius:8px;padding:8px;font-size:12px;font-weight:600;line-height:1.25;border-bottom:2px solid #000">Book</div><div class="fx " style="background:#FFD7B8;border-radius:8px;padding:8px;font-size:12px;font-weight:600;line-height:1.25;border-bottom:2px solid #000">Something changes</div><div class="fx " style="background:#FFD7B8;border-radius:8px;padding:8px;font-size:12px;font-weight:600;line-height:1.25;border-bottom:2px solid #000">Ask for help</div></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px"><div class="own" style="--i:0;background:#D8F3DC;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:600;text-align:center;white-space:nowrap">Who owns it</div><div class="own" style="--i:1;background:#D8F3DC;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:600;text-align:center;white-space:nowrap">Who owns it</div><div class="own" style="--i:2;background:#D8F3DC;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:600;text-align:center;white-space:nowrap">Who owns it</div><div class="own" style="--i:3;background:#D8F3DC;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:600;text-align:center;white-space:nowrap">Who owns it</div></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px"><div class="sup" style="--i:0;background:#E0DBFF;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:600;text-align:center;white-space:nowrap">Support contact</div><div></div><div></div><div class="sup" style="--i:0;background:#E0DBFF;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:600;text-align:center;white-space:nowrap">Support contact</div></div></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Research</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2022</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">eDreams ODIGEO · Set up the research project and its design</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-Omnichannel.html">A booking journey with no single channel</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">For eDreams, I established the whole research project for a study on why customers book with the airline and not the online travel agency, with an agency running the fieldwork in languages I do not speak. Customers use both in the same purchase, and the agency loses them when they do not know who helps if something goes wrong.</p>
+<div style="margin:20px 0 0;border-left:3px solid #3B3BF5;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">The study led to a support contact before and after booking, a booking flow that shows who owns each step, and A/B tests.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-Omnichannel.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+<sc-if value="{{ showMyTrips }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-MyTrips.html" aria-label="Can travellers find their way around a booking after they pay?" style="display:flex;gap:14px;justify-content:center;align-items:center;background:#DCEBFF;height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div role="img" aria-label="Screens of the eDreams post-booking flow, shown one after another" style="position:relative;height:244px;aspect-ratio:314 / 548;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(20,20,60,.18)"><img class="mtf f" style="--i:0" src="images/2cc92708.png" alt=""><img class="mtf" style="--i:1" src="images/7863593a.png" alt=""><img class="mtf" style="--i:2" src="images/e9d57615.png" alt=""><img class="mtf" style="--i:3" src="images/ba1a41bc.png" alt=""><img class="mtf" style="--i:4" src="images/f766079b.png" alt=""><img class="mtf" style="--i:5" src="images/19a86af8.png" alt=""></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Research</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Design</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2023</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">eDreams ODIGEO · UX Researcher and co-designer</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-MyTrips.html">Can travellers find their way around a booking after they pay?</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">I tested a new post-booking timeline for the eDreams app in an unmoderated test with 12 travellers, and turned what they struggled with into five recommendations.</p>
+<div style="margin:20px 0 0;border-left:3px solid #3B3BF5;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">All 12 found the tabs and a hotel to book. 7 of 12 found the animations and the hotel pop-up overwhelming, so I recommended calming them down. The product team applied all five recommendations and shipped the new design as part of the product vision for the upcoming year.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-MyTrips.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+<sc-if value="{{ showEnergy }}" hint-placeholder-val="{{ true }}">
+<article class="card" style="display:flex;flex-direction:column;background:#fff;border:1px solid #EAEAEA;border-radius:24px;overflow:hidden">
+<a href="CaseStudy-EnergyCopilot.html" aria-label="An energy copilot that admits when it is unsure" style="display:flex;gap:14px;justify-content:center;align-items:center;background:#F1FBCB;height:300px;padding:28px;box-sizing:border-box;overflow:hidden"><div class="cvr c4" style="--st:2.2s"><div class="ph"><img class="s f" style="--i:0" src="images/5fa73243.png" alt="Today screen"><img class="s" style="--i:1" src="images/54eb9ed0.png" alt="Suggestion screen with reasons"><img class="s" style="--i:2" src="images/7476deb1.png" alt="Approved screen with undo"><img class="s" style="--i:3" src="images/8d8e67c0.png" alt="Suggestion screen when the forecast is uncertain"><i class="tap" style="left:29.2%;top:68.8%;--i:0"></i><i class="tap" style="left:50.0%;top:87.7%;--i:1"></i><i class="tap" style="left:78.7%;top:24.7%;--i:2"></i><i class="tap" style="left:50.0%;top:87.7%;--i:3"></i></div><span class="cp f" style="--i:0">Today: see why</span><span class="cp" style="--i:1">Suggestion: approve</span><span class="cp" style="--i:2">Approved: undo within 12 s</span><span class="cp" style="--i:3">Not sure: asks first</span></div></a>
+<div style="display:flex;flex-direction:column;flex:1;padding:28px 28px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px"><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52">Design</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52;border-color:#3B3BF5;color:#3B3BF5">Built with AI</span><span style="display:inline-block;border:1px solid #D5D5DA;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#4A4A52;border-color:#D9A900;color:#8A6A00">Work in progress</span><span style="margin-left:auto;font-size:13px;color:#6A6A72">2026</span></div>
+<div style="margin:0 0 8px;font-size:14px;font-weight:500;color:#3B3BF5">Self-initiated · Designer</div>
+<h2 style="margin:0 0 14px;font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-0.02em"><a class="tl" href="CaseStudy-EnergyCopilot.html">An energy copilot that admits when it is unsure</a></h2>
+<p style="margin:0;font-size:15px;line-height:1.45">An AI assistant for solar households in Portugal that shows why it suggests something and says when the forecast is shaky. I designed six screens, a small design system, a working prototype and how the assistant behaves: approve and undo, and asking first when it is unsure. ChatGPT and Grok for the first drafts and an interactive version, Google Antigravity and Claude Code for the prototype; I made the layout, hierarchy and wording decisions.</p>
+<div style="margin:20px 0 0;border-left:3px solid #D9A900;padding-left:14px"><div style="font-size:16px;font-weight:600;line-height:1.3">Not tested with potential users yet. Next step: test it with solar owners.</div></div>
+<div style="flex:1"></div>
+<a class="pill" href="CaseStudy-EnergyCopilot.html" style="margin-top:24px;align-self:flex-start;background:#F2F2F4;border-radius:14px;padding:14px 22px;display:flex;gap:28px;align-items:center;font-size:16px;font-weight:500"><span>View case</span><span>→</span></a>
+</div>
+</article>
+</sc-if>
+</div>
+
+<!-- experience -->
+<section id="experience" style="padding-bottom:96px">
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid #EAEAEA;padding-top:14px;font-size:14px;margin-bottom:32px"><span>Detailed experience</span><span>10+ years</span></div>
+<h2 style="margin:0 0 40px;font-weight:500;font-size:56px;line-height:1;letter-spacing:-0.03em">Where I have worked</h2>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA;align-items:center">
+<div style="flex:2 1 300px;min-width:0"><div style="font-size:20px;font-weight:500">Senior Product Researcher</div><div>PandaDoc</div><div style="margin-top:12px;max-width:620px"><ul style="margin:0;padding-left:18px;font-size:15px;color:#2B2B31;line-height:1.45"><li style="margin-bottom:6px"><b>AI research workflows.</b> I build AI-assisted research workflows that product teams use to run their own research projects, with supervision from the research team.</li><li style="margin-bottom:6px"><b>Trust in AI contract review (2026).</b> 14 interviews and a five-step concept test gave a verdict on every step. Steps 1 to 4 are now being tested with customers as a premium feature, and AI-suggested edits were held back.</li><li style="margin-bottom:6px"><b>AI trust study.</b> Desk research with usage and churn data set the limits of a planned AI feature. Shipped as first planned, it put a significant share of enterprise customers at risk of churn.</li><li style="margin-bottom:0"><b>Adoption research for the Growth area.</b> I found why teams of 2–50 stop at basic e-signature instead of using templates, automation and integrations. It led to a personalised onboarding and trial experiment: activation and trial-to-paid conversion increased significantly in exposed cohorts. Other teams reused the report in planning for two quarters.</li></ul></div></div>
+<div style="flex:1 1 200px;min-width:0">Nov 2024 – Present</div>
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Portugal, remote</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA;align-items:center">
+<div style="flex:2 1 300px;min-width:0"><div style="font-size:20px;font-weight:500">Senior UX Researcher</div><div>Printify</div><div style="margin-top:12px;max-width:620px"><ul style="margin:0;padding-left:18px;font-size:15px;color:#2B2B31;line-height:1.45"><li style="margin-bottom:6px"><b>Merchant attributes survey (2023–24).</b> I ran it two years in a row, in-house and then with an agency. It reshaped next-year priorities, the roadmap and team structure, and led to a priority support team and three shipping initiatives.</li><li style="margin-bottom:6px"><b>Cashback and profit view (2024).</b> I co-designed the flow after 15 interviews, then ran the prioritisation session with finance, business, product and design. The roadmap shipped, cashback enrolment increased significantly three months after launch, and it is still live.</li><li style="margin-bottom:6px"><b>Automated quality check.</b> Research with merchants shaped the launch, and the refund rate fell significantly.</li><li style="margin-bottom:0"><b>Storefront trust and usability research.</b> The findings with consumers fed the product backlog.</li></ul></div></div>
+<div style="flex:1 1 200px;min-width:0">Apr 2023 – Nov 2024</div>
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Remote</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA;align-items:center">
+<div style="flex:2 1 300px;min-width:0"><div style="font-size:20px;font-weight:500">Senior UX Researcher</div><div>eDreams ODIGEO</div><div style="margin-top:12px;max-width:620px"><ul style="margin:0;padding-left:18px;font-size:15px;color:#2B2B31;line-height:1.45"><li style="margin-bottom:6px"><b>Airline vs agency study.</b> I established the whole research project and its design, with an agency running the fieldwork in languages I do not speak. The study asked why customers book with airlines and not the online agency. It led to a support contact before and after booking, a booking flow showing who owns each step, and A/B tests on reviews. <a href="CaseStudy-Omnichannel.html" style="text-decoration:underline">Read the case</a></li><li style="margin-bottom:6px"><b>eDreams Prime.</b> I researched what drives adoption and how to grow it, mainly in the Spanish and French markets, and found the moment in flight search to offer Prime so that user need and revenue goals lined up. The findings fed the product backlog.</li><li style="margin-bottom:6px"><b>Ancillaries demand study.</b> Co-run with another researcher across 5 markets. It ranked 26 travel add-ons and found two high-demand products missing from the backlog.</li><li style="margin-bottom:0"><b>Research operations.</b> I built the research roadmap from scratch, and a user-testing process that all researchers and designers adopted.</li></ul></div></div>
+<div style="flex:1 1 200px;min-width:0">Apr 2022 – Apr 2023</div>
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Remote</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA;border-bottom:1px solid #EAEAEA;align-items:center">
+<div style="flex:2 1 300px;min-width:0"><div style="font-size:20px;font-weight:500">UX Designer &amp; UX Researcher</div><div>OLX Group</div><div style="margin-top:12px;max-width:620px"><ul style="margin:0;padding-left:18px;font-size:15px;color:#2B2B31;line-height:1.45"><li style="margin-bottom:6px"><b>The research function.</b> I helped establish research processes, best practices and the field at company level, across 4 European markets for OLX, Otomoto and Otodom.</li><li style="margin-bottom:6px"><b>Price rating (2019).</b> Three interview waves in Portugal and Poland. The speedometer we chose is still live on Otomoto.</li><li style="margin-bottom:6px"><b>Price discovery for Otomoto (2020).</b> Interviews, a large survey and a competitor benchmark gave the team a clear call on each price feature: explore next, consider later or don’t pursue.</li><li style="margin-bottom:6px"><b>Customer journeys for Otomoto and Otodom.</b> I identified the pain points that set priorities for product and business teams.</li><li style="margin-bottom:6px"><b>Employee experience project.</b> Three co-creation workshops and a roadmap presented to HR. Onboarding satisfaction increased significantly against previous surveys.</li><li style="margin-bottom:0"><b>Earlier, as a designer.</b> Property discovery on web and mobile (search, filtering, listing exploration), plus search subscriptions, notifications and alerts.</li></ul></div></div>
+<div style="flex:1 1 200px;min-width:0">2016 – 2022</div>
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Portugal</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-bottom:1px solid #EAEAEA;align-items:center">
+<div style="flex:2 1 300px;min-width:0"><div style="font-size:20px;font-weight:500">UI/UX Designer</div><div>Quiver</div><div style="font-size:15px;color:#4A4A52;margin-top:8px;max-width:560px">Worked with product and development to build Quiver on mobile, a Mac desktop app and a responsive web app.</div></div>
+<div style="flex:1 1 200px;min-width:0">Feb 2015 – Aug 2016</div>
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Portugal</div>
+</div>
+</section>
+
+<!-- education and certifications -->
+<section id="education" style="padding-bottom:96px">
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid #EAEAEA;padding-top:14px;font-size:14px;margin-bottom:32px"><span>Education and certifications</span><span>Tools and languages</span></div>
+<h2 style="margin:0 0 40px;font-weight:500;font-size:56px;line-height:1;letter-spacing:-0.03em">What I have studied</h2>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA">
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Education</div>
+<div style="flex:3 1 400px;min-width:0">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-bottom:14px"><div><div style="font-size:20px;font-weight:500">Service Design</div><div>Aalto University</div></div><div style="color:#6A6A72">2024</div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:14px 0;border-top:1px solid #EAEAEA"><div><div style="font-size:20px;font-weight:500">UX/UI Design and User Research</div><div>EDIT.</div></div><div style="color:#6A6A72">2015</div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-top:14px;border-top:1px solid #EAEAEA"><div><div style="font-size:20px;font-weight:500">Bachelor’s Degree, Communication and Media Studies</div><div>Escola Superior de Comunicação Social, IPL</div></div><div style="color:#6A6A72">2011 – 2014</div></div>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA">
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Certifications</div>
+<div style="flex:3 1 400px;min-width:0">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-bottom:14px"><div><div style="font-size:20px;font-weight:500">UX Certification (UX Master Certificate)</div><div>Nielsen Norman Group</div></div><div style="color:#6A6A72">2019</div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:14px 0;border-top:1px solid #EAEAEA"><div><div style="font-size:20px;font-weight:500">Leading UX (UX-PM levels 2 and 3)</div><div>UXalliance</div></div><div style="color:#6A6A72">2018</div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-top:14px;border-top:1px solid #EAEAEA"><div><div style="font-size:20px;font-weight:500">Agentic AI for Research</div><div>Maven, with John Whalen</div></div><div style="color:#6A6A72">2026</div></div>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA">
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Tools</div>
+<div style="flex:3 1 400px;min-width:0"><span class="sk">Miro</span><span class="sk">Figma</span><span class="sk">Dovetail</span><span class="sk">UserTesting</span><span class="sk">Rally</span><span class="sk">Respondent</span><span class="sk">Qualtrics</span><span class="sk">SurveyMonkey</span><span class="sk">Alchemer</span><span class="sk">Amplitude</span><span class="sk">Mixpanel</span><span class="sk">Looker</span><span class="sk">Excel / Google Sheets</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;padding:24px 0;border-top:1px solid #EAEAEA;border-bottom:1px solid #EAEAEA">
+<div style="flex:1 1 200px;min-width:0;color:#6A6A72">Languages</div>
+<div style="flex:3 1 400px;min-width:0">Portuguese (native), English (full professional proficiency)</div>
+</div>
+</section>
+
+<!-- contact -->
+<section id="contact" style="padding-bottom:120px">
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid #EAEAEA;padding-top:14px;font-size:14px;margin-bottom:32px">
+<span>Contact</span><span>Portugal</span><span>2026</span>
+</div>
+<h2 style="margin:0 0 40px;font-weight:500;font-size:56px;line-height:1;letter-spacing:-0.03em">Let’s talk!</h2>
+<div style="display:flex;flex-wrap:wrap;gap:16px 32px;font-size:20px;margin-bottom:40px">
+<a href="mailto:w26@falcaris.com" style="text-decoration:underline">w26@falcaris.com</a>
+<a href="https://www.linkedin.com/in/patriciarvfalcao/" style="text-decoration:underline">LinkedIn</a>
+</div>
+</section>
+
+</main>
+</div>
+</template>
+<script src="dc-lite.js"></script>
+<script>
+
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const open = s.open || { panda: true, printify: false, edreams: false, olx: false };
+const keys = ['panda', 'printify', 'edreams', 'olx'];
+const allOpen = keys.every((k) => open[k]);
+const toggle = (k) => () => {
+const cur = (this.state && this.state.open) || open;
+this.setState({ open: { ...cur, [k]: !cur[k] } });
+};
+const rot = (k) => (open[k] ? 'rotate(180deg)' : 'rotate(0deg)');
+const f = s.filter || 'all';
+const setF = (v) => () => this.setState({ filter: v });
+return {
+isAll: f === 'all', notAll: f !== 'all', isRes: f === 'research', notRes: f !== 'research', isDes: f === 'design', notDes: f !== 'design', isAi: f === 'ai', notAi: f !== 'ai',
+setAll: setF('all'), setRes: setF('research'), setDes: setF('design'), setAi: setF('ai'),
+showTrust: true,
+showPrintify: f === 'all' || f === 'research' || f === 'design',
+showOtomoto: f === 'all' || f === 'research' || f === 'design',
+showAttr: f === 'all' || f === 'research',
+showEdreams: f === 'all' || f === 'research',
+showMyTrips: f === 'all' || f === 'research' || f === 'design',
+showEnergy: f === 'all' || f === 'design' || f === 'ai',
+openPanda: open.panda, openPrintify: open.printify, openEdreams: open.edreams, openOlx: open.olx,
+togglePanda: toggle('panda'), togglePrintify: toggle('printify'), toggleEdreams: toggle('edreams'), toggleOlx: toggle('olx'),
+rotPanda: rot('panda'), rotPrintify: rot('printify'), rotEdreams: rot('edreams'), rotOlx: rot('olx'),
+allOpen: allOpen,
+notAllOpen: !allOpen,
+toggleAll: () => {
+const v = !allOpen;
+this.setState({ open: { panda: v, printify: v, edreams: v, olx: v } });
+},
+copied: !!s.copied,
+notCopied: !s.copied,
+copyEmail: () => {
+try {
+navigator.clipboard.writeText('w26@falcaris.com').then(() => {
+this.setState({ copied: true });
+setTimeout(() => this.setState({ copied: false }), 2000);
+}, () => {});
+} catch (e) {}
+}
+};
+}
+}
+
+dcMount(Component);
+</script>
+</body>
+</html>

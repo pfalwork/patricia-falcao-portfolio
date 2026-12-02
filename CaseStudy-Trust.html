@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – Trust in AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:inherit;text-decoration:none}
+.cap{font-size:13px;color:#6A6A72;margin-top:8px}
+.img{display:block;width:100%;height:auto;border:1px solid #E1E1E8;border-radius:8px}
+.lbl{font-size:14px;color:#6A6A72}
+.h2{font-weight:500;font-size:36px;letter-spacing:-0.02em;line-height:1.1;margin:0 0 20px}
+.h3{font-weight:500;font-size:28px;letter-spacing:-0.02em;line-height:1.15;margin:4px 0 12px}
+.sub{font-size:14px;font-weight:600;margin-bottom:4px}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;margin-right:6px;margin-bottom:6px}
+.row{display:flex;flex-wrap:wrap;gap:6px 32px;padding:14px 0;border-top:1px solid #DCDCE0}
+.rk{flex:0 0 200px;min-width:0;font-weight:600;font-size:15px}
+.rv{flex:1 1 420px;min-width:0;font-size:16px}
+@keyframes enter{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){.enter{animation:enter .5s ease both}}
+.sb{display:flex;align-items:center;gap:10px;border:0;border-radius:12px;padding:12px 14px;font-family:inherit;font-size:15px;font-weight:500;text-align:left;cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.sb:hover{transform:translateX(4px)}
+@media (prefers-reduced-motion:no-preference){.stepin{animation:enter .45s ease both}}
+.nb{border:1.5px solid #000;background:#fff;color:#000;border-radius:12px;padding:10px 18px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer;transition:background .2s ease,color .2s ease,opacity .2s ease}
+.nb:hover{background:#000;color:#fff}
+a:focus-visible,button:focus-visible{outline:3px solid #3B30A0;outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){.sb,.nb{transition:none}}@keyframes revealUp{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){figure,img:not(figure img){animation:revealUp linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+<div style="background:#fff;color:#000;font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.5">
+<div class="enter" style="max-width:1100px;margin:0 auto;padding:32px 16px 120px;box-sizing:border-box">
+<a href="index.html" style="font-size:15px;font-weight:500">← All work</a>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid #EAEAEA;padding-top:14px;font-size:14px;margin-top:40px"><span>B2B document software company</span><span>Interviews, Concept testing, AI prototyping, Design system</span><span>2026</span></div>
+<div style="display:flex;gap:10px;align-items:flex-start;background:#F5F5F7;border-radius:12px;padding:12px 16px;margin-top:24px;font-size:14px;max-width:760px"><b style="flex:none">NDA.</b><span>I cannot show the real screens of this product because of a non-disclosure agreement. Every screen on this page is a wireframe I redrew from the tested prototype, keeping its layout, labels and flow.</span></div>
+<h1 style="margin:24px 0 20px;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.03em">When people trust AI to review a contract</h1>
+<p style="margin:0 0 40px;max-width:680px;font-size:20px">I studied when people trust AI on documents, got a verdict on each screen of a five-step concept, then shaped the design strategy and co-designed the screens using the design system and AI.</p>
+<div class="lbl" style="margin:48px 0 8px">Challenge</div>
+<p style="margin:0 0 16px;max-width:720px">The business wanted to know whether people trust AI to act on a contract. The first brief mixed identity, signing and AI agents, so I narrowed it to sending and receiving, and added a five-step concept test when the decision owners needed an answer on one feature. The brief also carried an unproven “adoption ladder” from another product manager that stakeholders were already building on. Desk research contradicted it, so I aligned those stakeholders on testing it in the interviews.</p>
+<div class="lbl" style="margin:48px 0 8px">What I did</div>
+<div style="border-bottom:1px solid #EAEAEA"><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">1</span><div style="font-size:17px;max-width:760px">Narrowed the brief to sending and receiving, and added a five-step concept test when the decision owners needed an answer on one feature.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">2</span><div style="font-size:17px;max-width:760px">Aligned stakeholders on testing the unproven adoption ladder in the interviews, after desk research contradicted it.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">3</span><div style="font-size:17px;max-width:760px">Ran 14 interviews, 11 senders and 3 recipients, and analysed each one with a staged Claude workflow with evals and my review: 16 findings and 14 recommendations.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">4</span><div style="font-size:17px;max-width:760px">Turned each of the five concept steps into a keep, change or held-back verdict.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">5</span><div style="font-size:17px;max-width:760px">Shaped the design and UX strategy with the design lead, and co-designed the screens in Figma with the product designer, from design-system components.</div></div><div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid #EAEAEA"><span class="mk" style="width:26px;height:26px;font-size:13px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#000;color:#fff;font-weight:600;flex:none">6</span><div style="font-size:17px;max-width:760px">Gave the AI a rules file built from the research, so AI-built prototypes stayed consistent.</div></div></div>
+<div class="lbl" style="margin:48px 0 8px">What I found</div>
+<h2 class="h2">Adoption is not a ladder, and people trust AI they can check</h2>
+<p style="margin:0 0 16px;max-width:720px">I recruited 11 senders and 3 recipients from usage data. Each hour was 30 minutes on real past episodes and 20 on the concept.</p>
+<ul style="margin:0 0 20px;padding-left:20px;max-width:720px"><li style="margin-bottom:8px"><b>Adoption is not a ladder.</b> People test and learn a lot before they adopt a process through AI.</li><li style="margin-bottom:8px"><b>Proof beside the claim.</b> 10 of 11 senders and all 3 recipients wanted the exact source text next to each AI claim.</li><li style="margin-bottom:8px"><b>Checking follows the cost of a mistake.</b> 7 of 11 senders checked even though AI had never failed them. The job is to make checking fast.</li><li style="margin-bottom:8px"><b>Control keeps AI switched on.</b> Most wanted to decide when AI acts.</li></ul>
+<div class="lbl" style="margin:48px 0 8px">Design strategy</div>
+<h2 class="h2">What the research asked the design to do</h2>
+<p style="margin:0 0 20px;max-width:720px">The problem was not “how do we get people to trust AI?” but how to make AI people can check, control and undo. The three principles came from desk and academic research before the project; the interviews gave the evidence, and I judged every screen against them.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:0 0 8px"><div style="flex:1 1 260px;min-width:0;background:#FFD7B8;padding:22px 24px;box-sizing:border-box"><div style="font-weight:600;font-size:19px;margin-bottom:8px;line-height:1.2">Proof beside the claim</div><div style="font-size:15px"><b>Because</b> people check, even when AI has not failed them. So make checking fast: show the source text next to each claim.</div></div><div style="flex:1 1 260px;min-width:0;background:#BFE3FF;padding:22px 24px;box-sizing:border-box"><div style="font-weight:600;font-size:19px;margin-bottom:8px;line-height:1.2">The user starts it</div><div style="font-size:15px"><b>Because</b> control keeps AI switched on. People want to decide when AI acts, and be told what it does and does not know.</div></div><div style="flex:1 1 260px;min-width:0;background:#E4FF84;padding:22px 24px;box-sizing:border-box"><div style="font-weight:600;font-size:19px;margin-bottom:8px;line-height:1.2">A way back</div><div style="font-size:15px"><b>Because</b> checking follows the cost of a mistake. People act with more confidence when they can undo or decline.</div></div></div>
+<h3 class="h3" style="margin-top:40px">Two directions we weighed</h3>
+<div style="overflow-x:auto;margin-bottom:8px"><table style="border-collapse:collapse;width:100%;min-width:640px"><thead><tr><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Decision</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Options</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Chosen</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Why</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">Where the AI sits</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Comments inline in the contract, or a side panel</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Side panel</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">It keeps each claim next to its clause and its evidence, without adding AI comments into the contract itself.</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">Who starts the review</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Automatic, or started by the user</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Started by the user</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">More than half disliked a review they had not asked for, as the bet below shows.</td></tr></tbody></table></div>
+<div style="border:1.5px solid #000;border-radius:16px;padding:20px 24px;margin:20px 0 0;max-width:760px;box-sizing:border-box"><div style="font-weight:600;margin-bottom:6px">A deliberate user testing bet</div><div style="font-size:16px">I tested the wrong version on purpose. Step 1 showed the summary appearing without asking, so we would get evidence for “the user starts it” instead of my opinion. More than half disliked it, which backed my recommendation to make opt-in the default.</div></div>
+<div class="lbl" style="margin:48px 0 8px">Concept test</div>
+<h2 class="h2">Five steps, five verdicts</h2>
+<p style="margin:0 0 8px;max-width:720px">Five screens, from a summary to a suggested edit. For each: the problem, my design decision and the verdict. Screens are wireframes, because I cannot share the real product.</p>
+<div style="background:#F5F5F7;border-radius:20px;padding:28px;margin:24px 0 0;box-sizing:border-box"><div class="lbl" style="margin-bottom:16px">The five steps: pick a step, or use Next</div>
+<div style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="flex:0 1 250px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="5"><button type="button" class="sb" onClick="{{ s.pick }}" aria-pressed="{{ s.active }}" style="background:{{ s.btnBg }};color:{{ s.btnColor }}"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:{{ s.numBg }};color:{{ s.numColor }};font-size:12px;font-weight:600">{{ s.num }}</span><span style="flex:1 1 auto">{{ s.name }}</span><span style="flex:none;font-size:12px;font-weight:600;padding:2px 8px;border-radius:8px;background:{{ s.vbg }};color:#000">{{ s.verdict }}</span></button></sc-for>
+<div style="height:6px;background:#E1E1E8;border-radius:3px;margin-top:8px;overflow:hidden"><div style="height:6px;background:#3B30A0;border-radius:3px;transition:width .4s ease;width:{{ progress }}"></div></div>
+<div style="display:flex;gap:8px;margin-top:8px"><button type="button" class="nb" onClick="{{ prev }}" style="opacity:{{ prevOp }}">Back</button><button type="button" class="nb" onClick="{{ next }}">{{ nextLabel }}</button></div>
+</div>
+<div style="flex:1 1 520px;min-width:0">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="5"><sc-if value="{{ s.active }}" hint-placeholder-val="{{ false }}"><div class="stepin">
+<div style="display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:16px"><div><div class="lbl">Step {{ s.num }}</div><h3 class="h3" style="margin:2px 0 0">{{ s.title }}</h3></div><span class="chip" style="background:{{ s.vbg }};margin:0 0 0 auto">{{ s.verdict }}</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<sc-for list="{{ s.imgs }}" as="im" hint-placeholder-count="1"><figure style="margin:0"><img class="img" src="{{ im.src }}" alt="{{ im.alt }}"><figcaption class="cap">{{ im.cap }}</figcaption></figure></sc-for>
+<div><sc-for list="{{ s.notes }}" as="n" hint-placeholder-count="3"><div style="display:flex;gap:10px;align-items:flex-start;margin-bottom:8px;font-size:15px"><span style="flex:none;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#3B30A0;color:#fff;font-size:12px;font-weight:600">{{ n.n }}</span><div><b>{{ n.b }}</b> {{ n.t }}</div></div></sc-for></div>
+</div>
+<div style="flex:1 1 280px;min-width:0">
+<div class="sub">The problem to solve</div><p style="margin:0 0 10px;font-size:17px;font-weight:500">{{ s.problem }}</p>
+<p style="margin:0 0 14px;font-size:15px;color:#4A4A52"><b>What we heard.</b> {{ s.heard }}</p>
+<div class="sub">{{ s.stratLabel }}</div><div style="margin:4px 0 6px"><sc-for list="{{ s.chips }}" as="ch" hint-placeholder-count="2"><span class="chip" style="background:{{ ch.bg }}">{{ ch.t }}</span></sc-for></div>
+<p style="margin:0 0 10px;font-size:16px">{{ s.strategy }}</p>
+<sc-if value="{{ s.hasDecision }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:16px"><b>The decision.</b> {{ s.decision }}</p></sc-if>
+</div>
+</div>
+</div></sc-if></sc-for>
+</div>
+</div>
+<div class="cap" style="margin-top:16px">Wireframes redrawn from the tested prototype. Real screens are under NDA.</div></div>
+<div style="border-top:1px solid #EAEAEA;padding-top:32px"><div class="lbl" style="margin-bottom:12px">The verdicts</div><p style="margin:0 0 16px;max-width:720px;font-size:16px">Steps 1 and 4: change. Steps 2 and 3: keep. Step 5: held back.</p></div>
+<div style="border-top:1px solid #EAEAEA;padding-top:32px;margin-top:32px"><div class="lbl" style="margin-bottom:8px">Content design</div><h3 class="h3">The words carry the trust</h3><div style="overflow-x:auto;margin-bottom:8px"><table style="border-collapse:collapse;width:100%;min-width:640px"><thead><tr><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">As tested</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Recommended</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Why</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">A link to the playbook</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">The exact text from last year’s contract, beside the claim</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Almost everyone expected to see the source, not open a document</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Escalate”</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Escalate to @name”, with a note on what to review</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">All 3 recipients and 7 of 11 senders asked who receives it</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Suggested edit”</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Suggested by AI”</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">About half could not tell an AI edit from the counterparty’s</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Reject edit”</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Reject, keep current”</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">“Reject” read as “ask for changes”</td></tr></tbody></table></div></div>
+<div style="padding-top:24px"><div class="lbl" style="margin-bottom:8px">Beyond the happy path</div><h3 class="h3">What the AI does when it cannot be sure</h3><div style="overflow-x:auto;margin-bottom:8px"><table style="border-collapse:collapse;width:100%;min-width:640px"><thead><tr><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">State</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">What the user sees</th><th style="text-align:left;font-weight:600;font-size:14px;padding:10px 14px 10px 0;border-bottom:1.5px solid #000">Status</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">No history yet</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">The AI asks for last year’s contract instead of pretending to compare</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Tested in step 2</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">A long contract</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Short defaults first, more on request</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Tested in step 1</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">AI not sure</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">It says what it does not know, and gives no verdict</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Recommended, next to design</td></tr><tr><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px;font-weight:600">No source found</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">The claim is not shown, because no claim appears without its evidence</td><td style="vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid #EAEAEA;font-size:15px">Recommended, next to design</td></tr></tbody></table></div></div>
+<div class="lbl" style="margin:48px 0 8px">Prototype</div>
+<h2 class="h2">From findings to something people can try</h2>
+<p style="margin:0 0 20px;max-width:720px">I shaped the design and UX strategy with the design lead, and co-designed the screens in Figma with the product designer for this area, from design-system components. To keep AI-built prototypes consistent, I gave the AI a rules file built from the research: the components and tokens to use, and what the design must never do.</p>
+<div style="background:#F5F5F7;border-radius:16px;padding:22px 26px;margin:0 0 20px;max-width:760px;box-sizing:border-box"><div class="lbl" style="margin-bottom:10px">How the research reached the AI: each principle as a rule, with its reason</div><ul style="margin:0;padding-left:20px;font-size:16px"><li style="margin-bottom:8px"><b>Never show a claim without its source text.</b> Because 10 of 11 senders and all 3 recipients wanted the exact text.</li><li style="margin-bottom:8px"><b>Never act before the user starts it.</b> Because more than half disliked the summary they had not asked for.</li><li style="margin-bottom:0"><b>Always label text written by AI.</b> Because about half could not tell an AI edit from the counterparty’s.</li></ul></div>
+<div style="background:#F5F5F7;border-radius:16px;padding:22px 26px;margin:0 0 20px;max-width:760px;box-sizing:border-box"><div class="lbl" style="margin-bottom:10px">How I analysed the interviews with AI</div><p style="margin:0 0 10px;font-size:16px">I used Claude, set up as an agent that works in stages: extract, code, cluster and synthesise. I wrote the instructions for each stage and ran every interview through it on its own, one at a time.</p><ul style="margin:0;padding-left:20px;font-size:16px"><li style="margin-bottom:8px"><b>Evals on the core parts.</b> I checked the output against six tests: quotes match the transcript word for word; every code and theme traces to a named interview and passage; nothing was missed, compared with passages I coded by hand; the same interview gives the same codes when run twice; no claim without evidence, and no mix-up between senders and recipients; and numbers such as “10 of 11 senders” match a count I did by hand.</li><li style="margin-bottom:8px"><b>A human checked every output.</b> I verified the codes and themes against the transcripts and corrected them.</li><li style="margin-bottom:0"><b>The conclusions are mine.</b> The findings, the recommendations and the verdict on each step came from me, not from the AI.</li></ul></div>
+<p style="margin:0 0 16px;max-width:720px"><b>Where I did not use AI.</b> Deciding when AI should act, and the wording that carries trust. I reviewed every AI output against the design system and the research, but did not log the corrections or measure how much faster AI made the work.</p>
+<div class="lbl" style="margin:48px 0 8px">Results</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px"><div style="flex:1 1 240px;min-width:0;background:#F5F5F7;border-radius:16px;padding:24px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;margin-bottom:8px">Paused</div><div style="font-size:15px;color:#4A4A52">The teams building on the adoption ladder paused and reviewed their assumptions.</div></div><div style="flex:1 1 240px;min-width:0;background:#F5F5F7;border-radius:16px;padding:24px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;margin-bottom:8px">In test</div><div style="font-size:15px;color:#4A4A52">Steps 1 to 4 are being tested with selected customers, as a premium feature.</div></div><div style="flex:1 1 240px;min-width:0;background:#F5F5F7;border-radius:16px;padding:24px;box-sizing:border-box"><div style="font-size:30px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;margin-bottom:8px">Held back</div><div style="font-size:15px;color:#4A4A52">Step 5, AI suggesting edits, is held back for legal and trust reasons.</div></div></div>
+<p style="margin:20px 0 0;max-width:760px;font-size:14px;color:#6A6A72"><strong>Limits.</strong> It has not launched widely, so I cannot claim a business result yet. How we would know it works: opt-in rate, how often people open the source text, the split between accept, ask and escalate, and review time.</p>
+<div class="lbl" style="margin:48px 0 8px">Facts</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px 40px;padding:20px 0;border-top:1px solid #EAEAEA;border-bottom:1px solid #EAEAEA"><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Company</div><div style="font-weight:600;font-size:16px">B2B document software company</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Role</div><div style="font-weight:600;font-size:16px">Senior Product Researcher: led the study, shaped the design strategy, co-designed the screens</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Team</div><div style="font-weight:600;font-size:16px">The design lead and a product designer; decision owners from the business</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Methods</div><div style="font-weight:600;font-size:16px">Desk research, 14 interviews, concept test</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Sample</div><div style="font-weight:600;font-size:16px">11 contract senders, 3 recipients</div></div><div style="flex:1 1 200px;min-width:0"><div style="color:#6A6A72;font-size:14px">Time</div><div style="font-weight:600;font-size:16px">Aug – Oct 2026</div></div></div>
+</div>
+</div>
+</template>
+<script src="dc-lite.js"></script>
+<script>
+
+class Component extends DCLogic {
+renderVals() {
+const B='#BFE3FF', O='#FFD7B8', Y='#E4FF84';
+const note = (n, b, t) => ({ n: n, b: b, t: t });
+const data = [
+{ name: 'Summary', title: 'Summary of a renewal contract', verdict: 'Change', vbg: '#FFE9B8',
+imgs: [{ src: 'images/1bfaf6cd.png', alt: 'Step 1 wireframe: AI summary and key terms beside a contract', cap: 'Wireframe of the tested screen.' }],
+notes: [note(1, 'Summary.', 'Plain facts, no advice.'), note(2, 'Key terms.', 'Each links to its clause.'), note(3, 'Show more.', 'Short defaults, more on request.')],
+problem: 'How do we give a useful summary without AI getting ahead of the person?',
+heard: `To test the principle “the user starts it” as a hypothesis, we deliberately showed the summary appearing with no way to opt in. It was confirmed: more than half did not like that AI reviewed their contract without being asked. One fixed summary also did not suit everyone, and five senders keep call context in their own AI.`,
+stratLabel: 'Design strategy', chips: [{ t: 'The user starts it', bg: B }, { t: 'Proof beside the claim', bg: O }],
+strategy: 'The user opts in and starts it, with a visible off switch, and chooses what it shows. Key terms link to their clause. Facts only, and it says what it does not know.' },
+{ name: 'Upload or history', title: 'Upload, or use stored history', verdict: 'Keep', vbg: '#D8F3DC',
+imgs: [{ src: 'images/9f70b824.png', alt: 'Step 2: no history, the AI asks for an upload', cap: 'No history yet: the AI asks for an upload' }, { src: 'images/fd9b03ee.png', alt: 'Step 2 wireframe: history exists, the AI offers a review', cap: 'History exists: the AI offers a review' }],
+notes: [note(1, 'The offer.', 'Asks first. The user decides.'), note(2, 'The action.', 'One click to upload or review.')],
+problem: 'How do we get the previous contract to the AI with the least effort and the least doubt?',
+heard: 'The screen offers both routes: upload the previous contract, or review it against stored history. Six of 11 senders and one recipient expected stored history first, and nobody was told what an upload does with their file.',
+stratLabel: 'Design strategy', chips: [{ t: 'The user starts it', bg: B }],
+strategy: 'Keep both options, upload or review against stored history, so people use the route that fits. Say what happens to an uploaded file, and name consent for confidential contracts.' },
+{ name: 'Evidence', title: 'An AI comment with evidence beside it', verdict: 'Keep', vbg: '#D8F3DC',
+imgs: [{ src: 'images/bd7d6f41.png', alt: 'Step 3 wireframe: an AI comment citing last year’s accepted clause and the playbook', cap: 'Wireframe of the tested screen.' }],
+notes: [note(1, 'The clause.', 'The claim points at the exact text.'), note(2, 'The claim.', 'One line on what differs.'), note(3, 'The evidence.', 'Source text, not just a link.')],
+problem: 'How do we make checking an AI claim quick?',
+heard: 'Almost everyone expected to select the link and see the exact text from the previous contract, not only a link to a document.',
+stratLabel: 'Design strategy', chips: [{ t: 'Proof beside the claim', bg: O }],
+strategy: 'Selecting the link opens the exact text from the previous contract beside the claim, tied to its clause, so checking takes seconds.' },
+{ name: 'Accept, ask, escalate', title: 'Accept, ask or escalate', verdict: 'Change', vbg: '#FFE9B8',
+imgs: [{ src: 'images/e5222ccb.png', alt: 'Step 4 wireframe: a flagged clause with the previous clause and three actions', cap: 'As tested' }, { src: 'images/c394670b.png', alt: 'Step 4 refined: asking the counterparty opens an editable message', cap: 'Refined: ask the counterparty, with an editable message' }, { src: 'images/80e814cf.png', alt: 'Step 4 refined: escalating lets you tag a person and add a note', cap: 'Refined: escalate, tagging who and saying what to review' }],
+notes: [note(1, 'The flag.', 'Says why: this differs from your history.'), note(2, 'Previous clause.', 'Stays visible.'), note(3, 'Actions.', 'Accept, ask or escalate.')],
+problem: 'How do we let people act on a flagged clause with confidence, and recover if they are wrong?',
+heard: '“Escalate” was unclear to all 3 recipients and 7 of 11 senders: who receives it? Once a clause was accepted, there was no way back.',
+stratLabel: 'Design strategy', chips: [{ t: 'A way back', bg: Y }, { t: 'Proof beside the claim', bg: O }],
+strategy: 'Let the person edit the message to the counterparty, for example asking them to revert to last year’s clause. Let them tag who an escalation goes to and say what to review. Keep the previous clause visible while acting. The refined versions show the changes I recommended.' },
+{ name: 'AI edits', title: 'An AI-suggested edit', verdict: 'Held back', vbg: '#C9D6FF',
+imgs: [{ src: 'images/d1b5054d.png', alt: 'Step 5 wireframe: an AI-suggested edit with accept, reject and escalate', cap: 'Wireframe of the tested screen.' }],
+notes: [note(1, 'The basis.', 'What the suggestion is based on.'), note(2, 'The edit.', 'Old and new wording.'), note(3, 'Actions.', 'Accept, reject or escalate.')],
+problem: 'How do we offer AI-written wording without people losing track of who wrote it, or being stuck with it?',
+heard: 'The strongest, most negative reactions of the test. People said AI edits would create legal problems: changes need review by someone who knows these agreements, and could harm both speed and legal validity. Comparing contracts was fine. About half could not tell an AI edit from the counterparty’s, and “reject” read as “ask for changes”.',
+stratLabel: 'Design strategy and business decision', chips: [{ t: 'A way back', bg: Y }, { t: 'The user starts it', bg: B }],
+strategy: 'If the business still wanted it: label every suggestion “Suggested by AI”, show its basis, name what “reject” does, and let people revert an accepted edit.',
+decision: 'Showing AI edits to every customer risked distrust in the product, so the business held step 5 back and went ahead with steps 1 to 4 for its closest customers only.' }
+];
+const cur = (this.state && typeof this.state.step === 'number') ? this.state.step : 0;
+const go = (i) => () => this.setState({ step: Math.max(0, Math.min(4, i)) });
+const steps = data.map((d, i) => {
+const active = i === cur;
+return {
+num: i + 1, name: d.name, title: d.title, verdict: d.verdict, vbg: d.vbg,
+imgs: d.imgs, notes: d.notes, problem: d.problem, heard: d.heard,
+stratLabel: d.stratLabel, chips: d.chips, strategy: d.strategy,
+hasDecision: !!d.decision, decision: d.decision || '',
+active: active,
+btnBg: active ? '#3B30A0' : '#fff', btnColor: active ? '#fff' : '#000',
+numBg: active ? '#fff' : '#3B30A0', numColor: active ? '#3B30A0' : '#fff',
+pick: go(i)
+};
+});
+return {
+steps: steps,
+progress: ((cur + 1) / 5 * 100) + '%',
+prev: go(cur - 1),
+prevOp: cur === 0 ? 0.35 : 1,
+next: () => this.setState({ step: cur === 4 ? 0 : cur + 1 }),
+nextLabel: cur === 4 ? 'Start again' : 'Next'
+};
+}
+}
+
+dcMount(Component);
+</script>
+</body>
+</html>
